@@ -1,0 +1,5 @@
+{
+  "name": "AI Interior Designer",
+  "description": "Upload a photo of your room, add furniture images, and let AI generate a photorealistic render of your dream space.",
+  "requestFramePermissions": []
+}
